@@ -3,6 +3,13 @@
 // Example blog data — in real usage, you might fetch from a CMS or database
 export const blogPosts = [
   {
+    "slug": "elevator-guide-shoe-replacement-in-uae",
+    "title": "Elevator Guide Shoe Replacement in UAE: Find the Right Guide Shoe, Insert & Roller",
+    "date": "2026-12-08",
+    "description": "Learn about elevator guide shoes, inserts and roller wheels, and how to identify suitable replacement parts for lift maintenance in the UAE.",
+    "image": "/img/home/blog/elevator-guide-shoe-replacement-in-uae.webp"
+  },
+  {
     "slug": "elevator-encoder-replacement-in-uae",
     "title": "Elevator Encoder Replacement in UAE: Request a Quote for the Right Encoder, Cable & PG Card",
     "date": "2026-11-26",
