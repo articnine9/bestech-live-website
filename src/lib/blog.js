@@ -3,6 +3,13 @@
 // Example blog data — in real usage, you might fetch from a CMS or database
 export const blogPosts = [
   {
+    "slug": "elevator-door-roller-replacement-in-uae",
+    "title": "Elevator Door Roller Replacement in UAE: Types, Sizes & How to Order",
+    "date": "2026-12-16",
+    "description": "Explore elevator door roller types, sizes and product codes. Learn how to choose compatible replacement wheels and order from Bestech Parts in the UAE.",
+    "image": "/img/home/blog/elevator-door-roller-replacement-in-uae.webp"
+  },
+  {
     "slug": "elevator-guide-shoe-replacement-in-uae",
     "title": "Elevator Guide Shoe Replacement in UAE: Find the Right Guide Shoe, Insert & Roller",
     "date": "2026-12-08",
