@@ -3,6 +3,13 @@
 // Example blog data — in real usage, you might fetch from a CMS or database
 export const blogPosts = [
   {
+    "slug": "elevator-push-buttons-in-uae-buyers-guide",
+    "title": "Elevator Push Buttons in UAE: A Buyer's Guide to Types, Specifications & Replacement",
+    "date": "2026-12-28",
+    "description": "Explore elevator push button types, product codes and replacement tips. Find suitable lift control buttons for your system in the UAE.",
+    "image": "/img/home/blog/elevator-push-buttons-in-uae-buyers-guide.webp"
+  },
+  {
     "slug": "elevator-door-roller-replacement-in-uae",
     "title": "Elevator Door Roller Replacement in UAE: Types, Sizes & How to Order",
     "date": "2026-12-16",
